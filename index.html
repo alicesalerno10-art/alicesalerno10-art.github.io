@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alice Salerno, marketing</title>
+<meta name="description" content="Alice Salerno, marketing, strategia e comunicazione a Torino: esperienze, progetti, tesi e contatti.">
+<style>
+@font-face{font-family:Montserrat;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/montserrat-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:italic;font-weight:400;font-display:swap;src:url(fonts/montserrat-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/montserrat-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:italic;font-weight:500;font-display:swap;src:url(fonts/montserrat-latin-500-italic.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/montserrat-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:italic;font-weight:600;font-display:swap;src:url(fonts/montserrat-latin-600-italic.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/montserrat-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:italic;font-weight:700;font-display:swap;src:url(fonts/montserrat-latin-700-italic.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:normal;font-weight:800;font-display:swap;src:url(fonts/montserrat-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:italic;font-weight:800;font-display:swap;src:url(fonts/montserrat-latin-800-italic.woff2) format('woff2')}
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141414);
+--ink:light-dark(#161616,#f2efe8);
+--soft:light-dark(#555,#b9b5ad);
+--line:light-dark(#161616,#f2efe8);
+--hair:light-dark(#e4e1da,#2e2d2a);
+--yel:#ffcf3f;
+--red:light-dark(#d9331b,#ff6a4d);
+--alt:light-dark(#ffe9e2,#2a1a17)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,nav,.label,.meta,.btns,.grade{font-family:Montserrat,system-ui,sans-serif}
+h1{font-size:clamp(44px,7vw,84px);font-weight:800;line-height:.98;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800;line-height:1.05;margin:0 0 20px;letter-spacing:-.01em}
+h3{font-size:21px;font-weight:700;line-height:1.25;margin:0 0 6px}
+p{margin:0 0 14px}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--red)}
+a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding-block:clamp(44px,6vw,90px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);max-width:none}
+nav b{font-weight:800;font-size:18px;margin-right:auto;white-space:nowrap}
+nav .links{display:flex;overflow-x:auto;scrollbar-width:none}
+nav .links::-webkit-scrollbar{display:none}
+nav .links a{flex:none;padding:10px 12px;font-weight:500;font-size:15px;text-decoration:none}
+@media(max-width:600px){nav b{display:none}nav .wrap{padding-inline:6px}}
+
+.hero{position:relative;overflow:hidden;isolation:isolate;border-bottom:2px solid var(--line);color:#1b1012;
+background:radial-gradient(ellipse 60% 70% at 88% 18%,#ff7a59 0%,#ff7a5900 70%),radial-gradient(ellipse 55% 60% at 8% 95%,#ffd84d 0%,#ffd84d00 70%),radial-gradient(ellipse 50% 55% at 60% 105%,#ff9fb4 0%,#ff9fb400 70%),linear-gradient(135deg,#ffe7a8 0%,#ffc08a 55%,#ff9d7a 100%)}
+.blob{position:absolute;z-index:-1;border-radius:50%}
+.b1{width:min(40vw,520px);aspect-ratio:1;right:-9vw;top:-10vw;background:#e2381f;opacity:.85}
+.b2{width:min(22vw,260px);aspect-ratio:1;right:22vw;bottom:-6vw;background:#2f5bd3;opacity:.9}
+.b3{width:min(12vw,140px);aspect-ratio:1;right:12vw;top:52%;background:#ffcf3f;border:2px solid #1b1012}
+.hero .txt{position:relative;max-width:1240px;margin:0 auto;padding:clamp(56px,8vw,120px) max(5vw,16px)}
+.hero h1{max-width:9em}
+.kick{border-radius:999px;font-family:Montserrat,sans-serif;font-weight:700;font-size:clamp(18px,2.2vw,24px);margin:18px 0 26px;display:inline-block;background:#1b1012;color:#ffcf3f;padding:6px 12px}
+.hero p{max-width:34em}
+.hero p.first{font-size:clamp(19px,2vw,22px);line-height:1.5}
+.btns{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px;font-weight:700;font-size:17px;align-items:center}
+.btns a{display:inline-flex;align-items:center;min-height:44px}
+.hero .b-on{border-radius:999px;background:#1b1012;color:#fff;padding:0 20px;text-decoration:none}
+.hero .b-on:hover{color:#ffcf3f}
+.hero a:hover{color:#1b1012}
+@media(max-width:860px){.b1{width:70vw;right:-30vw;top:-20vw;opacity:.55}.b2{right:-8vw;bottom:-14vw;width:34vw;opacity:.6}.b3{display:none}}
+
+.hero p.first{font-style:italic;font-weight:500;max-width:none}
+@media(max-width:700px){.hero p.first br{display:none}}
+.hero p em,.pbody p em{font-style:italic}
+.sh span{font-style:italic;font-weight:600}
+.skills{list-style:none;padding:0;margin:4px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.skills li{font:600 14px Montserrat,sans-serif;background:#ffffffcc;color:#1b1012;border:1.5px solid #1b1012;border-radius:999px;padding:6px 14px}
+.edu-h{margin:22px 0 8px;font-weight:700}
+.edu-h + p{margin-bottom:6px}
+.cases,.ttl,.kitp,.note p,.contact p{font-style:italic}
+.exp li{font-weight:400}
+.meta{font-weight:500}
+.row{display:block}
+.label{font-weight:700;font-size:15px;color:var(--soft);padding-top:8px}
+@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr)}}
+
+.exp{padding:22px 0;border-top:1px solid var(--hair)}
+.exp:first-child{border-top:0;padding-top:0}
+.meta{font-size:15px;color:var(--soft);margin-bottom:8px}
+.meta strong{border-radius:999px;background:var(--red);color:#fff;font-weight:700;padding:2px 8px;margin-right:4px}
+.exp ul{margin:0;padding-left:20px}
+.exp li{margin-bottom:4px}
+
+.alt{background:var(--alt);border-block:2px solid var(--line)}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:start}
+.proj figure{border-radius:22px;overflow:hidden;margin:0;border:2px solid #1b1012;background:#dfe9e2;box-shadow:8px 8px 0 #1b1012;transform:rotate(1deg)}
+.proj img{display:block;width:100%;height:auto}
+.proj figcaption{font:14px/1.4 Montserrat,sans-serif;padding:8px 12px;background:var(--bg);border-top:2px solid var(--line)}
+.prize{border-radius:999px;display:inline-block;font:700 15px Montserrat,sans-serif;background:var(--yel);color:#161616;padding:4px 10px;border:2px solid #161616;margin-bottom:14px}
+.feat{margin:6px 0 18px;padding-left:20px}
+.feat li{margin-bottom:6px}
+@media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr)}}
+
+.sh{margin-bottom:36px}
+.sh span{display:block;font:700 16px Montserrat,sans-serif;color:var(--red);margin-bottom:6px}
+.sh h2{display:inline;margin:0;font-size:clamp(36px,5vw,58px);background:linear-gradient(transparent 60%,var(--mk,#ffcf3f) 60% 90%,transparent 90%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 4px}
+.alt .sh h2{--mk:#ffffff}
+.kit .sh span{color:#ffcf3f}.kit .sh h2{color:#fff;--mk:#e2381f}
+.contact .sh span{color:#ff9fb4}.contact .sh h2{color:#fff;--mk:#d9331b}
+.big{font-size:clamp(26px,3vw,34px);font-weight:800;line-height:1.1;margin-bottom:14px}
+.mlabel{font:italic 600 14px Montserrat,sans-serif;padding:8px 24px;border-block:2px solid #1b1012;background:#1b1012;color:#fff}
+.more{margin-top:56px}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:40px;align-items:start}
+.pcard{border-radius:24px;overflow:hidden;border:2px solid #1b1012;background:var(--bg);box-shadow:8px 8px 0 #1b1012}
+.pcard:nth-child(2){transform:rotate(-.6deg)}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal img,.cover{flex:none;width:100%;height:auto;display:block;scroll-snap-align:start;background:#fff}
+.cover{border:0}
+.galnav{display:flex;align-items:center;justify-content:space-between;background:#ffcf3f;color:#1b1012;border-top:2px solid #1b1012;font:700 15px Montserrat,sans-serif}
+.galnav button{min-width:48px;min-height:44px;border:0;background:none;font:800 20px Montserrat,sans-serif;color:#1b1012;cursor:pointer}
+.galnav button:focus-visible{outline:3px solid #d9331b;outline-offset:-3px}
+.pbody{padding:24px}
+.topics{list-style:none;padding:0;margin:4px 0 12px;display:flex;flex-wrap:wrap;gap:8px}
+.topics a{text-decoration:none;color:inherit;display:inline-block}.topics a:hover{color:var(--red)}
+.topics li{border-radius:999px;font:600 14px Montserrat,sans-serif;background:var(--alt);border:1.5px solid var(--line);padding:4px 10px}
+.cases{color:var(--soft)}
+.pcard .go{font:700 16px Montserrat,sans-serif;display:inline-flex;min-height:44px;align-items:center}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px;font:500 14px/1.3 Montserrat,sans-serif}
+.nums b{display:block;font-size:38px;font-weight:800;color:var(--red);line-height:1.05}
+.theses{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.thesis{border-radius:24px;border:2px solid #1b1012;padding:26px;display:flex;flex-direction:column;background:var(--tc);color:#1b1012;box-shadow:6px 6px 0 #1b1012}
+.thesis .meta{color:#4a3a36}.thesis .grade{color:#c42a14}.thesis a:hover{color:#c42a14}
+.theses .thesis:nth-child(1){--tc:#ffcf3f}.theses .thesis:nth-child(2){--tc:#ff9fb4}
+.grade{display:inline-block;align-self:flex-start;font-size:15px;font-weight:700;line-height:1;color:#fff!important;background:#1b1012;border-radius:999px;padding:6px 12px;margin:2px 0 10px}
+.course{font-size:clamp(22px,2.4vw,28px);font-weight:800;line-height:1.15;margin-bottom:10px}
+.ttl{font-style:italic;font-size:19px;line-height:1.4;margin:10px 0 12px}
+.thesis .go{margin-top:auto;font:700 16px Montserrat,sans-serif;display:inline-flex;align-items:center;min-height:44px}
+
+.kit{background:#2f5bd3;color:#fff;border-bottom:2px solid var(--line)}
+.kitp{font-size:19px;margin-bottom:34px}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:26px}
+.note{border-radius:20px;background:var(--c);color:#1b1012;padding:22px 20px 18px;border:2px solid #1b1012;box-shadow:6px 6px 0 #1b1012;transform:rotate(var(--r));transition:transform .2s}
+.note:hover{transform:rotate(0) translateY(-4px)}
+@media(prefers-reduced-motion:reduce){.note{transition:none}}
+.note b{display:block;font:800 24px/1.1 Montserrat,sans-serif;margin-bottom:8px}
+.note p{margin:0 0 12px;font-size:16px;line-height:1.45}
+.note small{border-radius:999px;font:700 13px Montserrat,sans-serif;background:#1b1012;color:#fff;padding:3px 8px}
+.contact{background:#161616;color:#f2efe8}
+.contact h2{color:var(--yel)}
+.contact p{max-width:34em}
+.clist{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 40px;margin-top:22px;font-family:Montserrat,sans-serif}
+.clist small{display:block;color:#aaa;font-size:14px}
+.clist a{color:#fff;font-weight:700;font-size:18px;overflow-wrap:anywhere}
+.clist a:hover{color:var(--yel)}
+footer{background:#161616;color:#999;font:14px Montserrat,sans-serif;padding:16px max(5vw,16px);border-top:1px solid #333}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sezioni">
+  <div class="wrap">
+    <b>Alice Salerno</b>
+    <div class="links">
+      <a href="#chi-sono">Chi sono</a>
+      <a href="#esperienze">Esperienze</a>
+      <a href="#progetti">Progetti</a>
+      <a href="#tesi">Tesi</a>
+      <a href="#contatti">Contatti</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="chi-sono">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="txt">
+    <h1>Alice Salerno</h1>
+    <div class="kick">Marketing, strategia e comunicazione</div>
+    <p class="first">Sono Alice, vivo a Torino e mi piace capire le persone:<br>perché scelgono un'azienda, perché decidono di parlarne bene,<br>cosa le fa tornare.</p>
+    <p>Da sempre mi muovo tra persone ed eventi: dal volontariato con la Colletta Alimentare e come animatrice, al teatro con la Fondazione Teatro Ragazzi, fino ai turni nella ristorazione. Lì ho imparato a organizzarmi sotto pressione e a lavorare in squadra, due cose che mi porto dietro in ogni progetto.</p>
+    <p class="edu-h">La mia formazione</p>
+    <p style="margin-bottom:18px">Ho studiato al <strong>Liceo Classico Massimo D'Azeglio</strong> di Torino e poi all'<strong>Università degli Studi di Torino</strong>, con la laurea triennale in <em>Scienze della Comunicazione</em> e la magistrale in <em>Direzione d'Impresa, Marketing e Strategia</em>.</p>
+    <ul class="skills">
+      <li>Content e piano editoriale</li><li>CRM</li><li>Analisi di mercato</li><li>Customer engagement</li><li>Canva</li><li>Excel</li>
+    </ul>
+    <div class="btns">
+      <a class="b-on" href="#contatti">Scrivimi</a>
+      <a href="https://www.linkedin.com/in/alice-salerno-83460b226">LinkedIn ↗</a>
+      <a href="#tesi">Leggi le tesi</a>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="esperienze">
+  <div class="wrap row">
+    <div class="sh"><span>Esperienze</span><h2>Dove ho lavorato</h2></div>
+    <div>
+      <div class="exp">
+        <div class="meta"><strong>05/2026 – oggi</strong> · Intellecto IP Srl, Torino</div>
+        <h3>Assistente alla Direzione Commerciale e Team Leader OKR</h3>
+        <ul>
+          <li>Gestione operativa del CRM aziendale su Notion.</li>
+          <li>Sviluppo, invio e monitoraggio delle offerte commerciali.</li>
+          <li>Coordinamento degli OKR dell'area commerciale: obiettivi, rischi e iniziative del team.</li>
+          <li>Proposta del piano editoriale per la pagina LinkedIn aziendale.</li>
+        </ul>
+      </div>
+      <div class="exp">
+        <div class="meta"><strong>02/2026 – 04/2026</strong> · Università degli Studi di Torino</div>
+        <h3>Tirocinio, Area Ricerca e Supporto alla Didattica</h3>
+        <ul>
+          <li>Realizzazione di tutte le slide del corso triennale di Social Media Management.</li>
+          <li>Analisi di mercato sui poliambulatori della Lombardia.</li>
+          <li>Analisi dati, database di contenuti scientifici, supporto a eventi e seminari.</li>
+        </ul>
+      </div>
+      <div class="exp">
+        <div class="meta"><strong>2022 – 2023</strong> · Università degli Studi di Torino</div>
+        <h3>Collaborazione studentesca, Direzione Didattica e Servizi agli Studenti</h3>
+        <ul><li>Supporto all'innovazione dei servizi delle Segreterie Studenti e assistenza agli studenti.</li></ul>
+      </div>
+      <div class="exp">
+        <div class="meta"><strong>2019 – 2024</strong> · Fondazione Teatro Ragazzi, ristorazione ed eventi</div>
+        <h3>Eventi e contatto con il pubblico</h3>
+        <ul><li>Organizzazione di spettacoli e attività culturali, gestione clienti in contesti ad alta intensità.</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="progetti">
+  <div class="wrap">
+    <div class="sh"><span>Progetti</span><h2>Cose che ho creato</h2></div>
+    <div class="proj" id="planty">
+      <div>
+      <span class="prize">1° premio, Equilibra Srl 2025</span>
+      <h3 class="big">Planty, coltiva il tuo benessere</h3>
+      <p>Per il contest "Wellbeing Factory – Nutri il tuo talento" di Equilibra Srl ho ideato da sola un gioco per avvicinare i più giovani agli integratori alimentari. Planty è una piantina da curare: ogni giorno ha un bisogno e tocca a te scegliere l'integratore giusto.</p>
+      <ul class="feat">
+        <li>Ogni scelta corretta vale una stella sulla carta fedeltà: 10 stelle danno 5 euro di sconto negli Equilibra Store.</li>
+        <li>Un test benessere adatta i bisogni di Planty a quelli di chi gioca.</li>
+        <li>Consigli di nutrizionisti, contatto diretto con l'azienda su WhatsApp e un diario dei miglioramenti.</li>
+        <li>Planty cresce con te, da germoglio ad albero.</li>
+      </ul>
+      <div class="btns" style="margin-top:0"><a href="equilibra-planty.pdf">Guarda il progetto (PDF) ↗</a></div>
+      </div>
+      <figure>
+      <img src="planty.jpg" alt="Tre schermate dell'app in cui Planty cresce da piantina ad albero" width="1400" height="788">
+      <figcaption>L'evoluzione di Planty, dalla presentazione del progetto</figcaption>
+    </figure>
+    </div>
+    <div class="more">
+      <article class="pcard">
+        <div class="pbody">
+          <div class="meta"><strong>02/2026 – 04/2026</strong> · Università degli Studi di Torino</div>
+          <h3>Le slide del corso di Social Media Management</h3>
+          <p>Durante il tirocinio ho realizzato tutte le slide del corso triennale di Social Media Management: 7 lezioni e oltre 200 slide, dai dati sull'uso dei social fino al calendario editoriale.</p>
+          <ul class="topics">
+            <li><a href="slide/1-trend-social.pdf">Trend social</a></li><li><a href="slide/2-ambiente-social-media.pdf">L'ambiente dei social media</a></li><li><a href="slide/3-segmentazione.pdf">Segmentazione e identità social</a></li><li><a href="slide/4-influenza-dei-gruppi.pdf">Influenza dei gruppi</a></li><li><a href="slide/5-strategie-smm.pdf">Strategie di social media marketing</a></li><li><a href="slide/6-piano-tattico.pdf">Piano tattico e calendario editoriale</a></li>
+          </ul>
+          <p class="cases">Tra i casi: Shein e Patagonia, Netflix, Nike.</p>
+          <p class="cases" style="margin:0">Clicca su una lezione per sfogliarne le slide (PDF).</p>
+        </div>
+        <div class="mlabel">Anteprima delle slide</div>
+        <div class="gal" id="gal" tabindex="0" aria-label="Anteprima delle slide del corso">
+          <img src="smm-1.jpg" alt="Slide: il mondo digitale espresso in cifre" width="1000" height="562">
+          <img src="smm-2.jpg" alt="Slide: i social media come specchio del modello di business, Shein contro Patagonia" width="1000" height="562">
+          <img src="smm-3.jpg" alt="Slide: segmentazione geografica, il caso Netflix" width="1000" height="562">
+          <img src="smm-4.jpg" alt="Slide: il piano marketing" width="1000" height="562">
+        </div>
+        <div class="galnav"><button type="button" id="gp" aria-label="Slide precedente">←</button><span id="gc">1 / 4</span><button type="button" id="gn" aria-label="Slide successiva">→</button></div>
+      </article>
+      <article class="pcard">
+        <div class="pbody">
+          <div class="meta"><strong>02/2026 – 04/2026</strong> · Università degli Studi di Torino</div>
+          <h3>Analisi di mercato dei poliambulatori in Lombardia</h3>
+          <p>Uno studio sulle strutture sanitarie private lombarde per individuare quelle a maggiore attrattività strategica. Ho costruito un database partendo dalla banca dati AIDA e da fonti pubbliche, analizzando dimensioni, servizi, accreditamento con il SSN e situazione economico-finanziaria.</p>
+          <div class="nums">
+            <div><b>319</b>strutture analizzate</div>
+            <div><b>46</b>in target per ricavi e servizi</div>
+            <div><b>10</b>analizzate in dettaglio</div>
+          </div>
+        </div>
+        <div class="mlabel">Una slide dell'analisi</div>
+        <img class="cover" src="lombardia.jpg" alt="Mappa della Lombardia con il numero di poliambulatori per provincia" width="1000" height="562">
+      </article>
+      <article class="pcard">
+        <div class="pbody">
+          <div class="meta"><strong>Laurea triennale</strong> · Corso di Web Design</div>
+          <h3>Il sito di un centro estetico</h3>
+          <p>Per l'esame di Web Design ho progettato e scritto da zero, in HTML e CSS con Bootstrap, il sito del Centro Estetico F&amp;C: sette pagine tra chi siamo, trattamenti, manicure, trucco, eventi ed e-shop, con il modulo di iscrizione alla newsletter.</p>
+          <a class="go" href="sito-centro-estetico/SALERNO.html">Apri il sito ↗</a>
+        </div>
+        <div class="mlabel">La home page</div>
+        <img class="cover" src="centro-estetico.jpg" alt="Home page del sito del Centro Estetico F&amp;C con foto delle cabine e dei trattamenti" width="1000" height="625">
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="tesi">
+  <div class="wrap row">
+    <div class="sh"><span>Formazione e tesi</span><h2>Cosa ho studiato</h2></div>
+    <div>
+      <div class="theses">
+        <article class="thesis">
+          <h3 class="course">Laurea magistrale in Direzione d'Impresa, Marketing e Strategia</h3>
+          <div class="grade">110 e lode</div>
+          <div class="meta">Università degli Studi di Torino, Dipartimento di Management · 2024 – 2026</div>
+          <p class="ttl">"Il ruolo delle persone nel Corporate Activism: i casi polarizzanti Leonardo S.p.A. e Patagonia"</p>
+          <p>Come le aziende coinvolgono i dipendenti quando prendono posizione su temi sociali e politici. Il confronto tra due casi opposti porta a un framework originale, "Engagement for Activism", per costruire una employee ambassadorship autentica.</p>
+          <a class="go" href="tesi-magistrale.html">Leggi la tesi ↗</a>
+        </article>
+        <article class="thesis">
+          <h3 class="course">Laurea triennale in Scienze della Comunicazione</h3>
+          <div class="grade">100/110</div>
+          <div class="meta">Università degli Studi di Torino, Dipartimento di Studi Umanistici · 2021 – 2024</div>
+          <p class="ttl">"Intesa Sanpaolo: Un'Analisi della Struttura Organizzativa e del Sostegno agli Eventi Sponsorizzati"</p>
+          <p>La struttura organizzativa e i valori del gruppo, le iniziative per il sociale e il ruolo degli eventi culturali sponsorizzati, con uno sguardo agli obiettivi di marketing che li accompagnano.</p>
+          <a class="go" href="tesi-triennale.pdf">Leggi la tesi (PDF) ↗</a>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band kit">
+  <div class="wrap">
+    <div class="sh"><span>Strumenti e lingue</span><h2>La mia cassetta degli attrezzi</h2></div>
+    <p class="kitp">Gli strumenti che uso davvero, e dove li ho usati.</p>
+    <div class="notes" id="tools"></div>
+  </div>
+</section>
+
+<section class="band contact" id="contatti">
+  <div class="wrap">
+    <div class="sh"><span>Contatti</span><h2>Parliamone davanti a un caffè</h2></div>
+    <p>Per un progetto, una collaborazione o una chiacchierata sul marketing.</p>
+    <div class="clist">
+      <div><small>Email</small><a href="mailto:alice.salerno10@gmail.com">alice.salerno10@gmail.com</a></div>
+      <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/alice-salerno-83460b226">alice-salerno-83460b226</a></div>
+      <div><small>Base</small><span style="font-weight:700;font-size:18px">Torino</span></div>
+    </div>
+  </div>
+</section>
+<footer>© 2026 Alice Salerno</footer>
+
+<script>
+{
+  const tools = [
+    ['Notion','Il mio CRM di tutti i giorni e la plancia degli OKR del team.','avanzato','#ffcf3f','-2deg'],
+    ['Excel','Analisi di mercato, dati e database per la ricerca.','avanzato','#ff9fb4','1.5deg'],
+    ['Canva','Le slide del corso di Social Media Management e la presentazione di Planty.','avanzato','#ffffff','-1deg'],
+    ['Photoshop','Ritocchi e grafiche per progetti accademici e personali.','intermedio','#ff7a59','2deg'],
+    ['HTML e CSS','Il sito di un centro estetico, costruito da zero per il corso di Web Design.','base','#b8e986','-1.5deg'],
+    ['Figma','Bozze e mockup di interfacce.','base','#c7b8ff','2deg'],
+    ['Italiano e inglese','Madrelingua e B2, certificazione di inglese in corso.','lingue','#ffe7a8','1deg']
+  ];
+  document.getElementById('tools').innerHTML = tools.map(([n,d,l,c,r]) => `<div class="note" style="--c:${c};--r:${r}"><b>${n}</b><p>${d}</p><small>${l}</small></div>`).join('');
+  const g=document.getElementById('gal'),gc=document.getElementById('gc'),n=g.children.length;
+  const cur=()=>Math.round(g.scrollLeft/g.clientWidth);
+  const go=d=>{const i=Math.max(0,Math.min(n-1,cur()+d));g.scrollTo({left:i*g.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+  document.getElementById('gp').addEventListener('click',()=>go(-1));
+  document.getElementById('gn').addEventListener('click',()=>go(1));
+  g.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}if(e.key==='ArrowRight'){e.preventDefault();go(1)}});
+  g.addEventListener('scroll',()=>{gc.textContent=(cur()+1)+' / '+n},{passive:true});
+}
+</script>
+</body>
+</html>
